@@ -38,7 +38,7 @@ export async function initGraphWasm(): Promise<SchemaWasmExports | null> {
 
   wasmInstancePromise = (async () => {
     try {
-      const response = await fetch('/wasm/schema_layout.wasm');
+      const response = await fetch(import.meta.env.BASE_URL + 'wasm/schema_layout.wasm');
       if (!response.ok) return null;
 
       let instantiated: WebAssembly.WebAssemblyInstantiatedSource;
