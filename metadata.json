@@ -1,0 +1,6 @@
+{
+  "name": "SchemaAtlas",
+  "description": "Interactive SQL-to-schema connection visualizer with multi-dialect DDL & query parsing and WebAssembly-accelerated graph navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
